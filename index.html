@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Next Buy – Tecnologia com bons preços | Ofertas Mercado Livre e Shopee</title>
+<meta name="description" content="Next Buy reúne ofertas de tecnologia do Mercado Livre e da Shopee em um só catálogo: fones e áudio, celulares e acessórios, informática e games.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://nextbuy.com.br/">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR"><meta property="og:site_name" content="Next Buy">
+<meta property="og:title" content="Next Buy – Tecnologia com bons preços">
+<meta property="og:description" content="Ofertas de tecnologia do Mercado Livre e da Shopee em um só lugar.">
+<meta property="og:url" content="https://nextbuy.com.br/"><meta property="og:image" content="https://nextbuy.com.br/assets/logo-hero.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"Next Buy","url":"https://nextbuy.com.br/","description":"Vitrine de ofertas de tecnologia do Mercado Livre e da Shopee."}</script>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<noscript><p style="padding:20px;text-align:center">Ative o JavaScript para ver os produtos da Next Buy.</p></noscript>
+<header><div class="bar">
+  <a class="logo" href="#topo"><img src="assets/logo-header.jpg" alt="Next Buy – logo" width="470" height="213"></a>
+  <nav><a href="#vitrine">Produtos</a><a href="#vitrine" id="navcat">Categorias</a><a href="#sobre">Sobre</a></nav>
+  <div class="search"><input id="q" type="search" placeholder="Pesquisar produtos…" aria-label="Pesquisar"></div>
+  <button class="btn ghost" id="admbtn" style="display:none">⚙ Gerenciar produtos</button>
+</div></header>
+
+<section class="hero" id="topo">
+  <img class="herologo" src="assets/logo-hero.jpg" alt="Next Buy – tecnologia com bons preços" width="960" height="640" fetchpriority="high"><h1 class="sr">Next Buy</h1>
+  <p>Tecnologia com bons preços</p>
+  <a class="btn" href="#vitrine">Ver produtos</a>
+</section>
+
+<main>
+  <h2 id="vitrine">Produtos em destaque</h2>
+  <div class="chips" id="chips"></div>
+  <div class="note" id="demonote" style="display:none">Exemplos de demonstração: imagens e preços são fictícios e os botões ficam desativados até você cadastrar produtos reais no painel.</div>
+  <div class="grid" id="grid"></div>
+  <div class="empty" id="empty" style="display:none">Nenhum produto encontrado.</div>
+  <h2 id="sobre">Sobre</h2>
+  <p style="color:var(--mut)">A Next Buy reúne ofertas de tecnologia do Mercado Livre e da Shopee em um só lugar. Ao clicar em “Ver oferta” você é levado à página da loja, onde preço e disponibilidade podem mudar. Alguns links podem ser de afiliado.</p>
+</main>
+<footer>© Next Buy · Preços e estoque são de responsabilidade das lojas. Participamos de programas de afiliados do Mercado Livre e da Shopee e podemos receber comissão, sem custo extra para você.</footer>
+
+<div id="adm"><div class="panel">
+  <div class="row" style="justify-content:space-between;align-items:center"><h2 style="margin:0">Gerenciar produtos</h2><span><button class="btn ghost" id="logout">Sair</button> <button class="btn ghost" id="close">Fechar</button></span></div>
+  <div class="cols">
+    <div>
+      <h3 id="ftitle" style="margin:16px 0 0">Novo produto</h3>
+      <label>Nome *</label><input id="fn" maxlength="140">
+      <div class="row"><div style="flex:1"><label>Preço (R$) *</label><input id="fp" inputmode="decimal" placeholder="199,90"></div><div style="flex:1"><label>Preço anterior</label><input id="fo" inputmode="decimal" placeholder="opcional"></div></div>
+      <div class="row"><div style="flex:1"><label>Loja *</label><select id="fs"><option value="ML">Mercado Livre</option><option value="SH">Shopee</option></select></div><div style="flex:1"><label>Categoria *</label><select id="fc"></select></div></div>
+      <label>Link da oferta / afiliado (https://…) *</label><input id="fl" type="url" placeholder="https://">
+      <label>Imagem: URL ou envie um arquivo</label>
+      <input id="fi" placeholder="https://… (URL da imagem)">
+      <div class="row" style="margin-top:8px"><input id="ff" type="file" accept="image/*"></div>
+      <div class="prev" id="prev">sem imagem</div>
+      <div class="row" style="margin-top:16px"><button class="btn" id="save">Salvar</button><button class="btn ghost" id="cancel">Limpar</button></div>
+    </div>
+    <div><h3 style="margin:16px 0 0">Produtos cadastrados</h3><div id="list"></div></div>
+  </div>
+</div></div>
+<div id="lg" role="dialog" aria-label="Login do administrador"><form class="box" id="lgf"><h3 style="margin:0 0 6px">Área administrativa</h3><label for="lge" style="margin-top:0">E-mail</label><input id="lge" type="email" autocomplete="username" required><label for="lgp">Senha</label><input id="lgp" type="password" autocomplete="current-password" required><div class="row" style="margin-top:14px"><button class="btn" type="submit">Entrar</button><button class="btn ghost" type="button" id="lgx">Cancelar</button></div></form></div>
+<div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
